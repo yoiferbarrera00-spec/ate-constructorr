@@ -1,0 +1,116 @@
+═══════════════════════════════════════════════════════════════════════════════
+  CONSTRUCTOR DE ATE - GUÍA DE INSTALACIÓN RÁPIDA
+═══════════════════════════════════════════════════════════════════════════════
+
+OPCIÓN 1: EJECUTAR LOCALMENTE (MÁS FÁCIL)
+───────────────────────────────────────────────────────────────────────────────
+
+Paso 1: Extrae el ZIP en una carpeta
+Paso 2: Abre una terminal/cmd en esa carpeta
+Paso 3: Ejecuta UNO de estos comandos (según tu sistema):
+
+  WINDOWS:
+  --------
+  • Si tienes Python 3:
+    python -m http.server 8000
+  
+  • Si tienes Python 2:
+    python -m SimpleHTTPServer 8000
+  
+  • Si tienes Node.js:
+    npx http-server
+
+  MAC / LINUX:
+  ────────────
+  • Si tienes Python 3:
+    python3 -m http.server 8000
+  
+  • Si tienes Node.js:
+    npx http-server
+
+Paso 4: Abre tu navegador en: http://localhost:8000
+Paso 5: ¡Listo! Comienza a diseñar tu ATE
+
+
+OPCIÓN 2: HOSTING EN LA NUBE (GRATIS)
+───────────────────────────────────────────────────────────────────────────────
+
+NETLIFY (Recomendado - Más fácil):
+1. Ve a https://netlify.com
+2. Crea una cuenta (gratis)
+3. Arrastra y suelta esta carpeta en Netlify
+4. ¡Tu sitio está en vivo!
+
+GITHUB PAGES:
+1. Crea un repositorio en GitHub
+2. Sube estos archivos
+3. Ve a Settings > Pages
+4. Selecciona "Deploy from branch"
+5. ¡Tu sitio está en vivo!
+
+VERCEL:
+1. Ve a https://vercel.com
+2. Importa esta carpeta
+3. ¡Tu sitio está en vivo!
+
+
+OPCIÓN 3: SERVIDOR WEB TRADICIONAL
+───────────────────────────────────────────────────────────────────────────────
+
+Si tienes un servidor web (Apache, Nginx, etc.):
+1. Copia todos los archivos a la carpeta public_html
+2. Accede a tu dominio
+3. ¡Listo!
+
+
+VERIFICACIÓN
+───────────────────────────────────────────────────────────────────────────────
+
+Después de instalar, verifica que:
+✓ Puedas ver la página de bienvenida
+✓ Puedas hacer clic en "Comenzar a Construir ATE"
+✓ Se cargue el formulario de Fase 1
+✓ Puedas escribir en los campos
+✓ El botón "Descargar PDF" funcione
+
+
+ARCHIVOS INCLUIDOS
+───────────────────────────────────────────────────────────────────────────────
+
+index.html              - Archivo principal (abre este)
+README.md              - Documentación completa
+INSTALACION.txt        - Este archivo
+assets/                - Estilos y scripts compilados
+__manus__/             - Archivos de utilidad
+
+
+REQUISITOS MÍNIMOS
+───────────────────────────────────────────────────────────────────────────────
+
+• Navegador web moderno (Chrome, Firefox, Safari, Edge)
+• Conexión a Internet (solo para la primera carga)
+• JavaScript habilitado
+
+
+PROBLEMAS COMUNES
+───────────────────────────────────────────────────────────────────────────────
+
+P: "No puedo ver la página"
+R: Verifica que el servidor esté corriendo y accede a http://localhost:8000
+
+P: "Los estilos no se ven bien"
+R: Limpia el caché (Ctrl+Shift+Delete) e intenta de nuevo
+
+P: "El PDF no se descarga"
+R: Verifica que JavaScript esté habilitado en tu navegador
+
+P: "¿Dónde se guardan mis datos?"
+R: Se guardan en la memoria del navegador (sesión actual)
+
+
+SOPORTE
+───────────────────────────────────────────────────────────────────────────────
+
+Para más información, lee el archivo README.md
+
+═══════════════════════════════════════════════════════════════════════════════
